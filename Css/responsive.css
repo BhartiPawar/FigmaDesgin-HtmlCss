@@ -1,0 +1,159 @@
+ 
+
+@media (min-width: 900px) and (max-width: 1200px) {
+    header nav {
+        padding: 20px 60px;
+    }
+    
+    header nav .nav-logo img {
+    width: 150px;
+    height: 50px;
+    }
+
+    nav .nav-items ul {
+        width: 540px;
+        height: 70px;
+    }
+
+    nav .nav-btns button {
+        width: 30px;
+    }
+
+    header .sub-container h1 {
+    font-size: 40px;
+    }
+
+    header .sub-container p {
+        font-size: 14px;
+    }
+
+    header .sub-container button {
+    margin: 30px auto 0;
+    padding: 12px 14px;
+    }
+
+    .FAQ .FAQ-head-btn {
+        height: 50px;
+        width: 156px;
+        padding: 12px 14px;
+    }
+
+    .plan-head-btn {
+    padding: 10px 12px;
+    }
+
+    .plan-head-btn .active {
+      padding: 5px 12px;
+    }
+
+    .plan-btn .plan-btn-first, .plan-btn .plan-btn-second {
+    padding: 5px 13px;
+    text-align: center;
+    }
+
+    .toggle {
+        display: none;
+    }
+
+    .category .category-card {
+        flex-wrap: wrap;
+    }
+}
+
+
+@media (min-width: 300px) and (max-width: 600px) {
+    nav .nav-items ul, nav .nav-btns button {
+        display: none;
+    }
+
+    header {
+        margin-bottom: 250px;
+    }
+
+    .toggle {
+        display: block;
+    }
+    
+    header nav {
+    padding: 40px 16px 14px;
+    }
+
+    header nav .nav-logo img {
+        width: 116px;
+        height: 35px;
+    }
+
+    header .sub-container h1 {
+        margin-bottom: 20px;
+    }
+    header .sub-container h1, .category .category-head h1, .device .device-head h1, .plan-head-content h1, .free-trial h1 {
+    font-size: 28px;
+    }
+
+    .para-show {
+        display: none;
+    }
+
+    .hide-para {
+        display: block;
+    }
+
+    .device-row-first , .device-row-second, .free-trial-container, .plan-container,.foot-top {
+        flex-wrap: wrap;
+    }
+
+    .FAQ .FAQ-head, .FAQ-container, .plan-head, .foot-bottom {
+        display: block;
+    }
+
+    .FAQ-head-content h1 {
+        font-size: 20px;
+    }
+
+    .FAQ .FAQ-head-btn {
+        padding: 20px 14px;
+    }
+
+    .plan-head-btn {
+        padding: 8px;
+        margin-top: 20px;
+        display: inline-flex;
+        gap: 10px;
+    } 
+
+    .plan-head-btn .active {
+        padding: 10px;
+    }
+
+    .free-trial-container {
+        text-align: center;
+    }
+
+    .free-trial-btn {
+        margin: 10vh auto 0;
+    }
+
+    .term-policy span {
+        margin-left: 0;
+    }
+
+    .foot-bottom {
+        margin-top: 20px;
+    }
+
+    .term-policy {
+        margin-top: 20px;
+    }
+
+    #cokkie, #Policy {
+        padding-left: 20px;
+    }
+
+    .foot-category .last{
+        margin-top: 30px;
+    }
+
+    .category .category-card {
+        flex-wrap: wrap;
+    }
+} 
